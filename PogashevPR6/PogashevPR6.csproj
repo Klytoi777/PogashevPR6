@@ -7,8 +7,8 @@
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
     <ProjectGuid>{994E43F3-D285-4C2D-99AE-EF784A6D9264}</ProjectGuid>
     <OutputType>WinExe</OutputType>
-    <RootNamespace>PRS6Shumeyko</RootNamespace>
-    <AssemblyName>PRS6Shumeyko</AssemblyName>
+    <RootNamespace>PogashevPR6</RootNamespace>
+    <AssemblyName>PogashevPR6</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
